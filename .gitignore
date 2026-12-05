@@ -1,0 +1,9 @@
+# MPLAB X build output and machine-specific settings
+build/
+dist/
+debug/
+nbproject/private/
+nbproject/Package-*.bash
+nbproject/Makefile-genesis.properties
+nbproject/Makefile-local-*.mk
+*.d
